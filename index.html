@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBMC - Home</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+    <style>
+        :root {
+            --blue-dark: #0b1b8a;
+            --blue-medium: #1f33c9;
+            --blue-light: #e8ecff;
+            --blue-very-light: #f5f7ff;
+        }
+
+        body {
+            background: linear-gradient(135deg, var(--blue-light), #ffffff);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #1a1f3d;
+        }
+
+        .navbar {
+            background-color: var(--blue-dark);
+            padding: 15px 0;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .navbar-brand, .nav-link {
+            color: #ffffff !important;
+            font-weight: 600;
+        }
+
+        .nav-link:hover, .nav-link.active {
+            color: #cdd4ff !important;
+        }
+
+        .hero-section {
+            background: linear-gradient(rgba(11,27,138,0.75), rgba(11,27,138,0.75)),
+                        url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: #ffffff;
+            padding: 110px 0;
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .hero-title {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .hero-subtitle {
+            font-size: 1.4rem;
+            opacity: 0.95;
+        }
+
+        .section-title {
+            color: var(--blue-dark);
+            text-align: center;
+            margin-bottom: 45px;
+            font-weight: 700;
+        }
+
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 90px;
+            height: 3px;
+            background-color: var(--blue-medium);
+            margin: 15px auto 0;
+        }
+
+        .card {
+            border: none;
+            border-radius: 14px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-title {
+            color: var(--blue-dark);
+            font-weight: 700;
+        }
+
+        .btn-card {
+            background-color: var(--blue-dark);
+            color: #ffffff;
+            font-weight: 600;
+            border: none;
+        }
+
+        .btn-card:hover {
+            background-color: #08146b;
+            color: #ffffff;
+        }
+
+        .footer {
+            background-color: var(--blue-dark);
+            color: #ffffff;
+            padding: 40px 0;
+            margin-top: 70px;
+        }
+
+        .footer-title {
+            font-size: 1.3rem;
+            margin-bottom: 18px;
+            font-weight: 600;
+        }
+
+        .footer-link {
+            color: #cdd4ff;
+            text-decoration: none;
+        }
+
+        .footer-link:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">OBMC</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="grade_calculator.html">Grade Calculator</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="clubs.html">Clubs</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <h1 class="hero-title">Welcome to OBMC</h1>
+            <p class="hero-subtitle">Excellence in Education Since 2025</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="container" id="about">
+        <h2 class="section-title">About Our School</h2>
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <p>OBMC is a forward-looking educational institution committed to academic excellence and student development. We foster a supportive learning environment that prepares students for real-world challenges.</p>
+                <p>Through modern facilities, dedicated educators, and a balanced curriculum, OBMC empowers learners to grow intellectually, socially, and personally.</p>
+                <a href="#" class="btn btn-card">Read More</a>
+            </div>
+            <div class="col-md-6">
+                <img src="download.jpg" alt="School Building" class="img-fluid rounded">
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="container mt-5">
+        <h2 class="section-title">Our Main Clubs</h2>
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1350&q=80" class="card-img-top" alt="Science Club">
+                    <div class="card-body">
+                        <h5 class="card-title">Science Clubs</h5>
+                        <p class="card-text">For people who love experimenting.</p>
+                        <a href="#" class="btn btn-card">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="chris-liverani-ViEBSoZH6M4-unsplash.jpg" class="card-img-top" alt="Math Club">
+                    <div class="card-body">
+                        <h5 class="card-title">Math Club</h5>
+                        <p class="card-text">For people who love solving numbers and values.</p>
+                        <a href="#" class="btn btn-card">Learn More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="product-school-DL-yyYDDNX4-unsplash.jpg" class="card-img-top" alt="Comm Arts Clubz">
+                    <div class="card-body">
+                        <h5 class="card-title">Comm Arts Club</h5>
+                        <p class="card-text">For people who love speaking and debating.</p>
+                        <a href="#" class="btn btn-card">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h3 class="footer-title">OBMC</h3>
+                    <p>123 Pedro Gil St.<br>Manila City, LC 676767<br>Phone: (123) 456-7890</p>
+                </div>
+                <div class="col-md-4">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="footer-link">Admissions</a></li>
+                        <li><a href="#" class="footer-link">Calendar</a></li>
+                        <li><a href="#" class="footer-link">Parent Portal</a></li>
+                        <li><a href="#" class="footer-link">Staff Directory</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h3 class="footer-title">Connect With Us</h3>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="footer-link">Facebook</a></li>
+                        <li><a href="#" class="footer-link">Twitter</a></li>
+                        <li><a href="#" class="footer-link">Instagram</a></li>
+                        <li><a href="#" class="footer-link">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <p>&copy; 2025 OBMC. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
